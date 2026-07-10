@@ -1,4 +1,4 @@
-A Flutter app with two buttons — one changes the background gradient color, one changes the gradient direction.
+A Flutter application that allows users to dynamically customize gradient backgrounds by generating colors and changing gradient directions.
 
 ## Built With
 - Flutter / Dart
